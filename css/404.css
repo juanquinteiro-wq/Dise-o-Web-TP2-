@@ -1,3 +1,8 @@
+
+.contenedor-imagen-404 {
+  margin-top: -300px;
+}
+
 body {
   display: flex;
   height: 800px;
@@ -7,17 +12,27 @@ body {
   text-align: center;
 }
 
-.pagina-error h1 {
-  margin: 0;
-  color: #29251d;
-  font-size: 180px;
+.imagen-404 {
+  width: 500px;
+  height: auto;
 }
 
-.pagina-error h2 {
+.mensaje-error {
+  margin: 0;
+  color: #29251d;
+  font-size: 32px;
+}
+
+.descripcion-error{
   margin: 0 0 8px;
+  font-size: 20px;
 }
 
-.pagina-error h3 {
-  margin: 0;
-  color: #29251d;
+.boton {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #29251d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
 }

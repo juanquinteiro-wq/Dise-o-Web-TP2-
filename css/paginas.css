@@ -85,4 +85,11 @@
 
 .confirmacion a {
   color: #740000;
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #29251d;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
 }
+
